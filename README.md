@@ -1046,6 +1046,7 @@ Source credits and permission notes are on each case page. BeatAPI-authored docu
 
 ## More galleries
 
+- [Nano Banana 3](https://beatapi.io/nano-banana-3-prompts) · [GitHub](https://github.com/BeatAPI/awesome-nano-banana-3-prompts)
 - [Fable 5.2](https://beatapi.io/fable-5-2-videos) · [GitHub](https://github.com/BeatAPI/awesome-fable-5-2-videos)
 - [Seedream 5.5](https://beatapi.io/seedream-5-5-prompts) · [GitHub](https://github.com/BeatAPI/awesome-seedream-5-5-prompts)
 - [GPT Image 2.6](https://beatapi.io/gpt-image-2-6-prompts) · [GitHub](https://github.com/BeatAPI/awesome-gpt-image-2-6-prompts)
