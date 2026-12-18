@@ -4,7 +4,7 @@
 
 Source-attributed Seedream 5.5 images, prompts, editing chains, and model comparisons curated by [BeatAPI](https://beatapi.io/seedream-5-5-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedream-5-5-prompts). **92 examples · 29 complete prompts** — click any card to open its prompt, reference inputs, or original post.
 
-**[Live Prompt Gallery](https://beatapi.io/seedream-5-5-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedream-5-5-prompts)** · **[Use Seedream 5.5 API](https://beatapi.io/seedream-5-5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedream-5-5-prompts)** · **[Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedream-5-5-prompts)** · **[API Docs](https://docs.beatapi.io/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedream-5-5-prompts)** · [简体中文](./README.zh-CN.md) · [Contribute](./CONTRIBUTING.md)
+**[Live Prompt Gallery](https://beatapi.io/seedream-5-5-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedream-5-5-prompts)** · **[Use Seedream 5.5 API](https://beatapi.io/seedream-5-5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedream-5-5-prompts)** · **[Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedream-5-5-prompts)** · **[API Docs](https://docs.beatapi.io/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedream-5-5-prompts)** · [简体中文](./README.zh-CN.md) · [Contribute](./CONTRIBUTING.md) · [RapidAPI](https://rapidapi.com/kh844257437/api/seedream-5-5-api-ai-image-generator-multi-ref-editor) · [Apify](https://apify.com/beatapi/beatapi-seedream-5-5)
 
 **Browse by category:** [Latest examples (2)](#latest-examples) · [Typography (8)](#typography) · [Portraits (3)](#portraits) · [Transparent assets (7)](#transparent-assets) · [Photography (3)](#photography) · [Product (1)](#product) · [Landscape (1)](#landscape) · [Editing (4)](#editing) · [Illustration (1)](#illustration) · [Creator showcases & comparisons (17)](#creator-showcases) · [Community examples (27)](#community-examples) · [Official examples (18)](#official-examples)
 
@@ -726,6 +726,13 @@ Seedream Studio · <a href="./cases/seedream-studio-edit-r3.md">Full prompt</a><
 </td>
 </tr>
 </table>
+
+## Also Available On
+
+[![Try on RapidAPI](https://img.shields.io/badge/Try%20on-RapidAPI-0055DA?style=flat-square)](https://rapidapi.com/kh844257437/api/seedream-5-5-api-ai-image-generator-multi-ref-editor) [![Run on Apify](https://img.shields.io/badge/Run%20on-Apify-00B388?style=flat-square)](https://apify.com/beatapi/beatapi-seedream-5-5)
+
+- **RapidAPI Hub:** [Seedream 5.5 API on RapidAPI](https://rapidapi.com/kh844257437/api/seedream-5-5-api-ai-image-generator-multi-ref-editor) — official BeatAPI access channel on RapidAPI Hub
+- **Apify Store:** [Seedream 5.5 Actor on Apify](https://apify.com/beatapi/beatapi-seedream-5-5) — official BeatAPI access channel on Apify Store
 
 ## Source and license
 
