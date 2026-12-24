@@ -75,7 +75,7 @@ function buildEn() {
   const galleryUrl = `https://beatapi.io/seedream-5-5-prompts?${UTM_README}`;
   const apiUrl = `https://beatapi.io/seedream-5-5-api?${UTM_README}`;
   const pricingUrl = `https://beatapi.io/pricing?${UTM_README}`;
-  const docsUrl = `https://docs.beatapi.io/quick-guide?${UTM_README}`;
+  const docsUrl = `https://beatapi.io/docs/quick-guide?${UTM_README}`;
 
   const promptCount = cases.filter((c) => c.hasPrompt).length;
 
@@ -130,7 +130,7 @@ function buildZh() {
   const galleryUrl = `https://beatapi.io/zh/seedream-5-5-prompts?${UTM_README}`;
   const apiUrl = `https://beatapi.io/zh/seedream-5-5-api?${UTM_README}`;
   const pricingUrl = `https://beatapi.io/zh/pricing?${UTM_README}`;
-  const docsUrl = `https://docs.beatapi.io/quick-guide?${UTM_README}`;
+  const docsUrl = `https://beatapi.io/docs/quick-guide?${UTM_README}`;
 
   const promptCount = cases.filter((c) => c.hasPrompt).length;
 
