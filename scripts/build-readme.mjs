@@ -9,8 +9,8 @@ const dataPath = path.join(repoRoot, 'data', 'gallery-index.json');
 const { categories, cases } = JSON.parse(fs.readFileSync(dataPath, 'utf8'));
 
 const REPO = 'awesome-seedream-5-5-prompts';
-const UTM_README = `utm_source=github&utm_medium=readme&utm_campaign=${REPO}`;
-const UTM_CARD = `utm_source=github&utm_medium=card&utm_campaign=${REPO}`;
+const UTM_README = `utm_source=github&utm_medium=referral&utm_campaign=${REPO}`;
+const UTM_CARD = `utm_source=github&utm_medium=referral&utm_campaign=${REPO}`;
 
 function escHtml(str) {
   return String(str)
